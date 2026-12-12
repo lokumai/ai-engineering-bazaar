@@ -11,7 +11,7 @@ description: >
   backgrounds and copy (M81), Agentic UI (M82), the cast's colours (M83), and M84 to M90 (content
   and site fixes, the home page in Turkish and Persian, Dariush's motif, block menus in the top layer,
   and About, the story of the Bazaar); Caravan built (M91), its real trends waiting (M92) and its second
-  round (M93); multilingual SEO (M96); translated objectives on the site (M98) and in the bundle (M99); the story in the bundle (M100); three screen recordings and Human in the Loop moved into Agentic UI (M101); the search filters applied by a button (M102); a laptop section in Inference Engines (M103); the word count in the bundle (M105), the checklist index (M106), the diagrams without empty rects (M107) and five logos without CSS (M108); the About page in Turkish and Persian (M109); the module page's own words in Turkish and Persian (M110); the footer without its first row (M111); the tool-call recording cropped to the chat and the reasoning recording sped up (M112); the LokumAI mark on the References' Modules subsection (M113); stall 1 naming the treaty and the About page's name (M114); a replay button on every animated recording (M115); the quick quiz on both tracks (M116); the privacy note for the mobile app (M117); translated titles in the bundle's index (M118); lot-map in Code Agents and Agents in Practice (M119); Advanced Deployment split into LLM and agent deployment (M120); a map of the generative AI stack in Agent Frameworks (M121); Advanced LLM Deployment moved after Advanced LLM (M122); LLM Compression and offline/online post-training (M123); Advanced Agent Architectures after Advanced Multi-Agent (M124); agentic UI against traditional UI (M125); the Caravan notice as a centred caution bar (M126); Advanced Prompt Engineering named in full (M127); the footer and the privacy note redesigned, with a Feedback link (M128); ARTEX and Claude-BugHunter in Security (M129); progress moved between the site and the app in a link (M130); the app link files (M131); shared helpers and image sizes (M132); the site on phones (M133); deploy gated on CI, pinned workflows and flake fixes (M134); the specs re-measured (M135); FreeToken in Inference Engines (M136); the playground cleaned up (M137); and M41, the content bundle for the mobile reader. Each milestone carries its deliverables and acceptance
+  round (M93); multilingual SEO (M96); translated objectives on the site (M98) and in the bundle (M99); the story in the bundle (M100); three screen recordings and Human in the Loop moved into Agentic UI (M101); the search filters applied by a button (M102); a laptop section in Inference Engines (M103); the word count in the bundle (M105), the checklist index (M106), the diagrams without empty rects (M107) and five logos without CSS (M108); the About page in Turkish and Persian (M109); the module page's own words in Turkish and Persian (M110); the footer without its first row (M111); the tool-call recording cropped to the chat and the reasoning recording sped up (M112); the LokumAI mark on the References' Modules subsection (M113); stall 1 naming the treaty and the About page's name (M114); a replay button on every animated recording (M115); the quick quiz on both tracks (M116); the privacy note for the mobile app (M117); translated titles in the bundle's index (M118); lot-map in Code Agents and Agents in Practice (M119); Advanced Deployment split into LLM and agent deployment (M120); a map of the generative AI stack in Agent Frameworks (M121); Advanced LLM Deployment moved after Advanced LLM (M122); LLM Compression and offline/online post-training (M123); Advanced Agent Architectures after Advanced Multi-Agent (M124); agentic UI against traditional UI (M125); the Caravan notice as a centred caution bar (M126); Advanced Prompt Engineering named in full (M127); the footer and the privacy note redesigned, with a Feedback link (M128); ARTEX and Claude-BugHunter in Security (M129); progress moved between the site and the app in a link (M130); the app link files (M131); shared helpers and image sizes (M132); the site on phones (M133); deploy gated on CI, pinned workflows and flake fixes (M134); the specs re-measured (M135); FreeToken in Inference Engines (M136); the playground cleaned up (M137); official courses for other agents in Agents in Practice (M138); and M41, the content bundle for the mobile reader. Each milestone carries its deliverables and acceptance
   criteria as `- [ ]` checkboxes, ticked as the work lands, and closes with a dated report; the loop
   that governs that is below, in this file.
   NOT here: why a choice was made (BRAINSTORM.md), or any rule that outlives the milestone
@@ -19,8 +19,8 @@ description: >
 authority: state
 writes: agent, every session
 status: active
-covers: "M50 to M137, 2026-11-06 onward, and M41, which part 2 held for PR #57"
-last_updated: 2026-11-25
+covers: "M50 to M138, 2026-11-06 onward, and M41, which part 2 held for PR #57"
+last_updated: 2026-12-12
 ---
 
 # 📈 PROGRESS, part 3 — M50 onward
@@ -2817,6 +2817,26 @@ opened once the store accounts give the two identifiers they need.
 - [ ] **After merging, on the live site**: `https://app-site-association.cdn-apple.com/a/v1/ai-bazaar.lokum.dev`
       serves the iOS file, Google's Digital Asset Links API verifies the Android one, and a scanned code opens
       the app directly.
+---
+
+## 🏁 Milestone M138: Agents in Practice points to other agents' official courses, DONE
+
+A reader complained that the module sends everyone to Claude; the colleague's suggestion, which the author
+accepted on 2026-12-12: keep the Claude courses, explain why we start with Claude, and name the alternatives
+with their own courses (D149).
+
+- [x] **"Why Take These Courses"** (both tracks, EN/TR/FA): two more reasons to start with Claude: the
+      tools change every few weeks, so a course of our own per tool would go stale; and the agents have
+      converged on Claude Code's ideas and names (slash commands, skills, plan mode, AGENTS.md), so the
+      skill carries over.
+- [x] **"Courses for Other Agents"** after the Claude courses (For Everyone: "...AI Assistants"), optional,
+      each with its mark: Codex (OpenAI Academy, Build with AI), Antigravity (Google's Learn guides and
+      the 90-minute Google Skills lab, Engineers only), GitHub Copilot (Microsoft Learn, GitHub Copilot
+      Fundamentals), Devin (Devin University, Cognition's own), OpenCode (OpenCode School, stated as a
+      community course). Every page was fetched; Cursor was left out because cursor.com/learn redirects
+      to a page that is not Cursor's. New mark: `devin-mono.svg`, Devin's own favicon from devin.ai.
+- [x] **Gate (2026-12-12)**: typecheck; 1,666 unit tests; build, link and bundle checks; the new section
+      screenshotted in light, dark and Persian.
 ---
 
 > **← Part 2: [`PROGRESS_2.md`](PROGRESS_2.md)** — M16 to M49. **← Part 1: [`PROGRESS_1.md`](PROGRESS_1.md)**

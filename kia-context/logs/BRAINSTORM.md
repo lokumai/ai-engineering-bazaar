@@ -9,8 +9,8 @@ description: >
 authority: reasoning
 writes: agent, when a decision is taken
 status: active
-covers: "D97 to D148 so far, and D89, which part 2 held for PR #57 — 2026-11-06 onward"
-last_updated: 2026-11-19
+covers: "D97 to D149 so far, and D89, which part 2 held for PR #57 — 2026-11-06 onward"
+last_updated: 2026-12-12
 ---
 
 # 🧠 BRAINSTORM, part 3 — D97 onward
@@ -1491,6 +1491,18 @@ these numbers that get stale quickly. review MANIFESTO carefully and revise it a
   also declined: "it is modern website and being heavy is natural".
 - **Rejected:** `pinType: 'transform'`; a client-only art component (breaks navigation to /); turning off
   prefetch for the show pages; removing or pausing the ambient animations.
+
+### D149 · Other agents get their vendors' courses, not ours · 2026-12-12
+
+- **Context:** a reader without a Claude account felt the module left them out; a colleague asked for the
+  alternatives (OpenCode, Antigravity, Hermes, Copilot, Cursor, Codex) to be named first.
+- **Decision:** Claude stays the path, with the reason stated: the tools change every few weeks, and the
+  agents share Claude Code's interface, so the skill transfers. After the Claude courses, each alternative
+  is one line with its mark and its vendor's own course (M138). Only courses whose pages were read are
+  linked, and a community course is labelled as one.
+- **Rejected:** writing and maintaining a course per tool (stale within weeks, and the vendor already keeps
+  one); putting the alternatives first (the four Claude courses remain the required path); linking a
+  course that could not be verified (Cursor's learn page now redirects off Cursor's site).
 ---
 
 > **← Part 2: [`BRAINSTORM_2.md`](BRAINSTORM_2.md)** — D26 to D96. **← Part 1:

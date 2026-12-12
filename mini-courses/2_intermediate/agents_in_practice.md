@@ -41,8 +41,13 @@ to practise, for three reasons:
 - **The most feature-rich**: one subscription gives you chat, Claude Code, Cowork and more, and
   most of the features this series has described are already in them.
 
-Everything you learn here is also useful with other agents. The parts have different names in different
-tools, but they do the same jobs.
+Your team may use another agent, such as Codex, Antigravity, GitHub Copilot, Devin or OpenCode. We
+still start with Claude, for two more reasons. First, these tools change every few weeks, so a course
+of our own for each one would be out of date before you finished it. Second, the agents have come to
+look alike: most of them took Claude Code's ideas, and often its names too. Slash commands, skills, plan
+mode and AGENTS.md work the same way in most of them, as [Code Agents](coding_agents.md) showed. So what
+you learn with Claude carries over to the others. If you use another agent, also take its own official
+course; they are listed after the Claude courses below.
 
 To see what an agent does while it works, look at the figure below. It shows lot-map, a free plugin
 for Claude Code: each tool call, model step, file read, shell command and subagent lights up on a map as
@@ -182,6 +187,27 @@ repository. It is an agent loop with tools, context and a plan.
 (Do not confuse Cowork with **Claude Duet**. With Cowork, you start the work. With Duet, Claude
 starts it: Duet runs on its own computer in the cloud, watches the apps you connect, and comes to
 you with a brief every morning. [Personal Agents](personal_agents.md) covers it.)
+
+## Courses for Other Agents
+
+These courses are optional. If you work with one of these agents, take its official course after the
+Claude courses. Each vendor keeps its own course up to date, which is why we point to them and do not
+write our own.
+
+- ![](./images/logos/openai-mono.svg)**[Codex](https://academy.openai.com/pages/courses)**: OpenAI
+  Academy's Build with AI courses cover building with Codex and the OpenAI API.
+- ![](./images/logos/antigravity.svg)**[Antigravity](https://antigravity.google/docs/learn/)**: Google's
+  Learn guides on prompting, how agents work and choosing a workflow, with three projects to build. For
+  hands-on practice, take the 90-minute lab
+  [Get Started with Google Antigravity](https://www.skills.google/focuses/163036?parent=catalog) on
+  Google Skills (you sign in with a Google account).
+- ![](./images/logos/githubcopilot-mono.svg)**[GitHub Copilot](https://learn.microsoft.com/en-us/training/paths/copilot/)**:
+  GitHub Copilot Fundamentals, a learning path on Microsoft Learn, from prompting to Copilot in the IDE,
+  chat and the command line.
+- ![](./images/logos/devin-mono.svg)**[Devin](https://learndevin.com/)**: Devin University, Cognition's
+  own courses for its cloud agent. Start with Devin Foundations.
+- ![](./images/logos/opencode-mono.svg)**[OpenCode](https://opencode.school/)**: OpenCode School, a free
+  course of 14 lessons and 11 exercises. It is written by the community, not by the OpenCode team.
 
 ## Key Terms
 

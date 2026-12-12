@@ -36,6 +36,13 @@ the time of writing, we think it is the most capable assistant for this kind of 
 trusted, and the one with the most features. What you learn with it also helps you with other AI
 assistants.
 
+Your team may use another AI assistant, such as ChatGPT and Codex, Gemini and Antigravity, or GitHub
+Copilot. We still start with Claude for two reasons. These tools change every few weeks, so a course of
+our own for each one would soon be out of date. And the assistants have come to work in much the same
+way, often with the same names for the same things, so what you learn with Claude helps you with the
+others too. If you use another assistant, you can also take its own course; they are listed after the
+Claude courses below.
+
 The picture below shows an AI agent at work. It comes from lot-map, a free add-on for Claude Code.
 Each time the agent reads a file, runs a command or asks the model, a light moves to that place on the map.
 
@@ -115,6 +122,22 @@ your computer. It takes about two and a half hours.
 (Do not confuse Cowork with **Claude Duet**. With Cowork, you start the work. With Duet, Claude
 starts it: Duet keeps an eye on the apps you connect, does work in the background, and comes to
 you with a short summary every morning.)
+
+## Courses for Other AI Assistants
+
+These courses are optional. If you use one of these assistants at work, you can take its own course
+after the Claude courses. The company that makes each one keeps its course up to date.
+
+- ![](../images/logos/openai-mono.svg)**[Codex](https://academy.openai.com/pages/courses)**: OpenAI
+  Academy, with courses on using AI at work and on building with Codex.
+- ![](../images/logos/antigravity.svg)**[Antigravity](https://antigravity.google/docs/learn/)**: Google's
+  guides on how to ask an agent for what you want and how agents work, with three small projects to try.
+- ![](../images/logos/githubcopilot-mono.svg)**[GitHub Copilot](https://learn.microsoft.com/en-us/training/paths/copilot/)**:
+  GitHub Copilot Fundamentals, a learning path on Microsoft Learn.
+- ![](../images/logos/devin-mono.svg)**[Devin](https://learndevin.com/)**: Devin University, the courses
+  of Cognition, the company that makes Devin.
+- ![](../images/logos/opencode-mono.svg)**[OpenCode](https://opencode.school/)**: OpenCode School, a free
+  course written by people who use OpenCode, not by the team that makes it.
 
 ## Summary
 

@@ -26,6 +26,8 @@ Aşağıdaki üç kurs ücretsiz ve kısa; yaparak öğreniyorsun. Hepsini araç
 
 Üçü de Anthropic'in geliştirdiği yapay zekâ asistanı ![](../images/logos/claude.svg)**Claude**'u kullanıyor. Bu yazıyı yazdığımız sırada bu tür işler için en yetenekli, en güvenilir ve en çok özelliğe sahip asistanın Claude olduğunu düşünüyoruz. Onunla öğrendiklerin başka yapay zekâ asistanlarında da işine yarar.
 
+Ekibin başka bir yapay zekâ asistanı kullanıyor olabilir: ChatGPT ve Codex, Gemini ve Antigravity ya da GitHub Copilot gibi. Yine de iki sebepten Claude ile başlıyoruz. Bu araçlar birkaç haftada bir değişiyor; her biri için ayrı bir kurs yazsak kısa sürede eskirdi. Üstelik asistanlar giderek birbirine benzer şekilde çalışıyor ve çoğu zaman aynı şeyler için aynı adları kullanıyor; bu yüzden Claude ile öğrendiklerin diğerlerinde de işine yarıyor. Başka bir asistan kullanıyorsan onun kendi kursunu da alabilirsin; bunlar aşağıda, Claude kurslarından sonra sıralı.
+
 Aşağıdaki resim, çalışan bir yapay zekâ agent'ını gösteriyor. Resim, Claude Code için ücretsiz bir
 eklenti olan lot-map'ten geliyor. Agent bir dosya okuduğunda, bir komut çalıştırdığında ya da modele bir
 şey sorduğunda, haritada o yere bir ışık gidiyor.
@@ -85,6 +87,16 @@ Kod yazmıyorsan, Claude 101'den sonra bu kursu al. **Claude Cowork**, Claude'un
 [Introduction to Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork), ona bu tür işleri devretmeyi öğretiyor. Ayrıca Chrome, Word, Excel, PowerPoint ve Outlook içindeki Claude'u ve yaptığı işe güvenmeden önce onu nasıl kontrol edeceğini gösteriyor. Kod yazmayı bilmen gerekmiyor; ücretli bir Claude planına, bilgisayarındaki klasörlerle çalışılan dersler için de Claude masaüstü uygulamasına ihtiyacın var. Yaklaşık iki buçuk saat sürüyor.
 
 (Cowork'ü **Claude Duet** ile karıştırma. Cowork'te işi sen başlatırsın. Duet'te ise işi Claude başlatır: bağladığın uygulamaları takip eder, arka planda iş yapar ve her sabah sana kısa bir özetle gelir.)
+
+## Diğer Yapay Zekâ Asistanları İçin Kurslar
+
+Bu kurslar isteğe bağlı. İş yerinde bu asistanlardan birini kullanıyorsan, Claude kurslarından sonra onun kendi kursunu alabilirsin. Her asistanı yapan şirket kendi kursunu güncel tutuyor.
+
+- ![](../images/logos/openai-mono.svg)**[Codex](https://academy.openai.com/pages/courses)**: OpenAI Academy, yapay zekâyı işte kullanmaya ve Codex ile bir şeyler geliştirmeye dair kurslarla.
+- ![](../images/logos/antigravity.svg)**[Antigravity](https://antigravity.google/docs/learn/)**: Google'ın rehberleri; bir agent'tan istediğini nasıl isteyeceğini ve agent'ların nasıl çalıştığını anlatıyor, denemen için üç küçük proje de var.
+- ![](../images/logos/githubcopilot-mono.svg)**[GitHub Copilot](https://learn.microsoft.com/en-us/training/paths/copilot/)**: GitHub Copilot Fundamentals, Microsoft Learn'de bir öğrenme yolu.
+- ![](../images/logos/devin-mono.svg)**[Devin](https://learndevin.com/)**: Devin University, Devin'i yapan şirket Cognition'ın kursları.
+- ![](../images/logos/opencode-mono.svg)**[OpenCode](https://opencode.school/)**: OpenCode School, OpenCode'u yapan ekibin değil, onu kullanan insanların yazdığı ücretsiz bir kurs.
 
 ## Özet
 

@@ -30,7 +30,7 @@ Peki neden ![](./images/logos/claude.svg)**Claude**? Bu yazıyı yazdığımız 
 - **En güvenilir olanı**: Anthropic güvenliği en başa koyuyor ve araçları riskli bir şey yapmadan önce sana soruyor.
 - **En zengin özelliklere sahip olanı**: tek bir abonelikle sohbet, Claude Code, Cowork ve daha fazlası geliyor; bu serinin anlattığı özelliklerin çoğu da zaten bunların içinde.
 
-Burada öğrendiğin her şey başka agent'larla çalışırken de işine yarar. Parçaların adı araçtan araca değişir, ama yaptıkları iş aynıdır.
+Ekibin başka bir agent kullanıyor olabilir: Codex, Antigravity, GitHub Copilot, Devin ya da OpenCode gibi. Yine de iki sebepten Claude ile başlıyoruz. Birincisi, bu araçlar birkaç haftada bir değişiyor; her biri için ayrı bir kurs yazsak, sen daha bitirmeden eskirdi. İkincisi, agent'lar giderek birbirine benzedi: çoğu Claude Code'un fikirlerini, çoğu zaman da adlarını aldı. Slash command'lar, skill'ler, plan mode ve AGENTS.md çoğunda aynı şekilde çalışıyor; [Code Agent'lar](coding_agents_tr.md) modülünde bunu görmüştük. Yani Claude ile öğrendiklerin diğerlerine de taşınıyor. Başka bir agent kullanıyorsan onun kendi resmî kursunu da al; bunlar aşağıda, Claude kurslarından sonra sıralı.
 
 Bir agent'ın çalışırken ne yaptığını görmek için aşağıdaki şekle bak. Şekil, Claude Code için ücretsiz
 bir plugin olan lot-map'i gösteriyor: her tool call, model adımı, dosya okuma, shell komutu ve subagent,
@@ -134,6 +134,16 @@ Bu kurs, [Harness Engineering](harness_engineering_tr.md) ve [Loop Engineering](
 Bir mühendis için Cowork, Claude Code ile aynı mantık, yalnızca bir repo yerine dokümanlara yönelmiş hali. Yani tool'ları, context'i ve bir planı olan bir agent döngüsü.
 
 (Cowork'ü **Claude Duet** ile karıştırma. Cowork'te işi sen başlatırsın. Duet'te ise işi Claude başlatır: Duet bulutta kendine ait bir bilgisayarda çalışır, bağladığın uygulamaları takip eder ve her sabah sana bir özetle gelir. Onu [Personal Agent'lar](personal_agents_tr.md) modülü anlatıyor.)
+
+## Diğer Agent'lar İçin Kurslar
+
+Bu kurslar isteğe bağlı. Bu agent'lardan biriyle çalışıyorsan, Claude kurslarından sonra onun resmî kursunu al. Her şirket kendi kursunu güncel tutuyor; biz de bu yüzden kendi kursumuzu yazmak yerine sana onları gösteriyoruz.
+
+- ![](./images/logos/openai-mono.svg)**[Codex](https://academy.openai.com/pages/courses)**: OpenAI Academy'nin Build with AI kursları, Codex ve OpenAI API ile bir şeyler geliştirmeyi anlatıyor.
+- ![](./images/logos/antigravity.svg)**[Antigravity](https://antigravity.google/docs/learn/)**: Google'ın Learn rehberleri; prompt yazmayı, agent'ların nasıl çalıştığını ve bir iş akışı seçmeyi anlatıyor, geliştirmen için üç proje de var. Uygulamalı pratik için Google Skills'teki 90 dakikalık [Get Started with Google Antigravity](https://www.skills.google/focuses/163036?parent=catalog) lab'ını al (bir Google hesabıyla giriş yapman gerekiyor).
+- ![](./images/logos/githubcopilot-mono.svg)**[GitHub Copilot](https://learn.microsoft.com/en-us/training/paths/copilot/)**: GitHub Copilot Fundamentals, Microsoft Learn'de bir öğrenme yolu; prompt yazmaktan IDE'deki Copilot'a, sohbete ve komut satırına kadar uzanıyor.
+- ![](./images/logos/devin-mono.svg)**[Devin](https://learndevin.com/)**: Devin University, Cognition'ın kendi bulut agent'ı için hazırladığı kurslar. Devin Foundations ile başla.
+- ![](./images/logos/opencode-mono.svg)**[OpenCode](https://opencode.school/)**: OpenCode School, 14 ders ve 11 alıştırmalık ücretsiz bir kurs. Kursu OpenCode ekibi değil, topluluk yazmış.
 
 ## Temel Terimler
 

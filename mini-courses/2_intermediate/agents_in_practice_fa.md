@@ -30,7 +30,7 @@ objectives:
 - **از همه قابل‌اعتمادتره**: Anthropic امنیت رو اولویت اول می‌ذاره و ابزارهاش قبل از هر کار پرریسکی ازت می‌پرسن.
 - **از همه پرامکانات‌تره**: با یه اشتراک، هم چت داری، هم Claude Code، هم Cowork و چیزهای دیگه، و بیشتر امکاناتی که این مجموعه تا حالا ازشون حرف زده همین الان توشونه.
 
-هر چی این‌جا یاد بگیری، با agent‌های دیگه هم به کارت میاد. اسم تیکه‌ها از یه ابزار به ابزار دیگه فرق می‌کنه، ولی کارشون همونه.
+ممکنه تیم تو از یه agent دیگه استفاده کنه، مثلاً Codex، Antigravity، GitHub Copilot، Devin یا OpenCode. ما بازم با Claude شروع می‌کنیم، به دو دلیل. اول این‌که این ابزارها هر چند هفته یه بار عوض می‌شن، برای همین اگه برای هر کدوم یه دوره‌ی جدا می‌نوشتیم، قبل از این‌که تو تمومش کنی کهنه می‌شد. دوم این‌که agent‌ها کم‌کم شبیه هم شدن: بیشترشون ایده‌های Claude Code رو برداشتن، و خیلی وقت‌ها اسم‌هاش رو هم. slash command‌ها، skill‌ها، plan mode و AGENTS.md توی بیشترشون یه‌جور کار می‌کنن، همون‌طور که توی [Code Agent‌ها](coding_agents_fa.md) دیدیم. پس چیزی که با Claude یاد می‌گیری به بقیه هم منتقل می‌شه. اگه از یه agent دیگه استفاده می‌کنی، دوره‌ی رسمی خودش رو هم بگذرون؛ اون‌ها پایین، بعد از دوره‌های Claude اومدن.
 
 برای این‌که ببینی یه agent موقع کار دقیقاً چی‌کار می‌کنه، به شکل پایین نگاه کن. این شکل lot-map رو
 نشون می‌ده، یه plugin رایگان برای Claude Code: هر tool call، هر قدم مدل، هر خوندن فایل، هر دستور shell و
@@ -134,6 +134,16 @@ flowchart TD
 برای یه engineer، Cowork همون منطق Claude Code‌ه، فقط به‌جای یه repository روی سندها کار می‌کنه. یعنی یه agent loop با tool‌ها، context و یه برنامه.
 
 (Cowork رو با **Claude Duet** قاطی نکن. توی Cowork کار رو تو شروع می‌کنی. توی Duet، خود Claude شروعش می‌کنه: Duet روی یه کامپیوتر مخصوص خودش توی cloud کار می‌کنه، حواسش به اپ‌هایی که بهش وصل کردی هست، و هر روز صبح با یه خلاصه میاد سراغت. توی [Personal Agent‌ها](personal_agents_fa.md) درباره‌ش حرف زدیم.)
+
+## دوره‌هایی برای agent‌های دیگه
+
+این دوره‌ها اختیاری‌ان. اگه با یکی از این agent‌ها کار می‌کنی، بعد از دوره‌های Claude دوره‌ی رسمی خودش رو بگذرون. هر شرکت دوره‌ی خودش رو به‌روز نگه می‌داره، برای همین ما به‌جای نوشتن دوره‌ی خودمون، تو رو می‌فرستیم سراغ اون‌ها.
+
+- ![](./images/logos/openai-mono.svg)**[Codex](https://academy.openai.com/pages/courses)**: دوره‌های Build with AI توی OpenAI Academy که ساختن چیزها با Codex و OpenAI API رو پوشش می‌دن.
+- ![](./images/logos/antigravity.svg)**[Antigravity](https://antigravity.google/docs/learn/)**: راهنماهای Learn گوگل درباره‌ی prompt نوشتن، طرز کار agent‌ها و انتخاب یه روش کار، با سه تا پروژه برای ساختن. برای تمرین عملی، lab 90 دقیقه‌ای [Get Started with Google Antigravity](https://www.skills.google/focuses/163036?parent=catalog) توی Google Skills رو بگذرون (باید با یه حساب Google وارد بشی).
+- ![](./images/logos/githubcopilot-mono.svg)**[GitHub Copilot](https://learn.microsoft.com/en-us/training/paths/copilot/)**: مسیر یادگیری GitHub Copilot Fundamentals توی Microsoft Learn، از prompt نوشتن تا Copilot توی IDE، چت و command line.
+- ![](./images/logos/devin-mono.svg)**[Devin](https://learndevin.com/)**: دوره‌های خود Cognition برای cloud agent‌ش، به اسم Devin University. با Devin Foundations شروع کن.
+- ![](./images/logos/opencode-mono.svg)**[OpenCode](https://opencode.school/)**: دوره‌ی رایگان OpenCode School با 14 درس و 11 تمرین. اون رو خود community نوشته، نه تیم OpenCode.
 
 ## اصطلاح‌های کلیدی
 

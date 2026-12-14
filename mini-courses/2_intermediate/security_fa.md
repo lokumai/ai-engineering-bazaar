@@ -138,8 +138,9 @@ graph LR
 - **[ARTEX](https://github.com/BaaRai/ARTEX)** یه سیستم penetration test‌ه که با چند agent کار می‌کنه و روی سرور خودت اجراش می‌کنی. هر یافته‌ای که گزارش می‌ده به request و response ضبط‌شده‌ای وصل می‌مونه که ثابتش می‌کنه، و هر کاری که می‌کنه از قانون‌های scope و تأیید یه آدم رد می‌شه.
 - **[claude-red](https://github.com/SnailSploit/Claude-Red)** اصلاً agent نیست؛ یه کتابخونه از **skill**‌های امنیت تهاجمیه، به همون معنایی که توی [Code Agent‌ها](coding_agents_fa.md) دیدیم. برای هر attack surface یه `SKILL.md` داره، و هر کدوم روش کار یه متخصص رو روی اون surface به یه coding agent معمولی یاد می‌ده.
 - **[Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** هم یه کتابخونه‌ی skill‌ه، ولی برای bug bounty ساخته شده؛ یعنی کاری که توش شرکت‌ها به محقق‌های بیرونی، برای حفره‌هایی که پیدا می‌کنن، پول می‌دن. skill‌هاش از صدها گزارش باگ عمومی‌شده درومده و کل کار رو پوشش می‌ده، از پیدا کردن حفره تا نوشتن گزارش.
+- ![](./images/logos/claude.svg)**[Claude Security](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-security)** پلاگین امنیتی خود Anthropic برای Claude Code‌ه. یه تیم از agent‌ها نقشه‌ی codebase‌ت رو درمیارن، توی هر بخشش دنبال آسیب‌پذیری می‌گردن و هر یافته رو قبل از این‌که به گزارش برسه جداگونه تأیید می‌کنن. بعد می‌تونه یافته‌های تأییدشده رو به فایل‌های patch تبدیل کنه که خودت بررسی و اعمالشون می‌کنی. فقط کدی رو اسکن کن که مال خودته یا اجازه‌ی تستش رو داری.
 
-این آخری از همه قشنگ‌تره، چون هیچ نرم‌افزار جدیدی لازم نداره: همون مکانیزم extension که توی Code Agent‌ها دیدیم برای این کار کافیه.
+این سه تای آخر از همه قشنگ‌ترن، چون هیچ نرم‌افزار جدیدی لازم ندارن: claude-red و Claude-BugHunter یه skill‌ان و Claude Security یه plugin‌ه، و همون مکانیزم extension که توی Code Agent‌ها دیدیم برای این کار کافیه.
 
 برعکسش هم به همین راحتی جواب می‌ده. [security-audit-skill](https://github.com/cloudflare/security-audit-skill) از ![](./images/logos/cloudflare.svg)Cloudflare همین شکل رو داره، فقط این بار نشونه رفته سمت کد خودت. یه audit چندمرحله‌ای اجرا می‌کنه و هر یافته رو قبل از گزارش کردن، جداگانه وارسی می‌کنه. خروجیش هم چیزیه که ماشین بتونه بخونه، نه یه لیست بلند از «شاید»‌ها. خلاصه اینکه حمله کردن به یه سیستم و دفاع ازش با یه مکانیزم انجام می‌شن، و تنها فرقشون اینه که چه `SKILL.md`‌ای به agent می‌دی.
 
@@ -241,4 +242,5 @@ jailbreaking یعنی مدل رو وادار کنی چیزی رو تولید ک�
 - [Strix](https://github.com/usestrix/strix)، [Shannon](https://github.com/KeygraphHQ/shannon)، [PentAGI](https://github.com/vxcontrol/pentagi)، [Pentest Swarm AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) و [ARTEX](https://github.com/BaaRai/ARTEX): agent‌هایی که خودشون penetration test انجام می‌دن
 - [claude-red](https://github.com/SnailSploit/Claude-Red): امنیت تهاجمی به شکل یه کتابخونه‌ی skill، برای agent‌ی که از قبل داری
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): bug bounty به شکل یه کتابخونه‌ی skill، از گزارش‌های عمومی‌شده
+- [Claude Security](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-security): پلاگین Anthropic که توش یه تیم از agent‌ها آسیب‌پذیری‌های کد خودت رو پیدا، تأیید و patch می‌کنن
 - [security-audit-skill](https://github.com/cloudflare/security-audit-skill): نیمه‌ی دفاعی همین مکانیزم، از Cloudflare، که هر یافته رو قبل از گزارش وارسی می‌کنه

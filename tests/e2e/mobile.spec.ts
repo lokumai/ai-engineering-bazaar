@@ -120,7 +120,9 @@ test('the page ends above the tab bar, not behind it', async ({ page }) => {
   await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
   const footer = (await page.locator('footer').last().boundingBox())!
   const bar = (await page.locator('.bz-bar-nav').boundingBox())!
-  expect(footer.y + footer.height, 'the last line of the page is under the tab bar').toBeLessThanOrEqual(bar.y + 1)
+  // Whole layout pixels: Chrome places these edges at fractions of a pixel (784.03 against 784 on CI),
+  // and a fraction of a pixel is not a visible overlap.
+  expect(Math.round(footer.y + footer.height), 'the last line of the page is under the tab bar').toBeLessThanOrEqual(Math.round(bar.y) + 1)
 })
 
 test('the catalog menu opens by touch and by keyboard, and closes by Escape and by a tap outside', async ({ page }) => {

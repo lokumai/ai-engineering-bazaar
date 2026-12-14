@@ -2849,7 +2849,11 @@ The author, 2026-12-14: add Anthropic's claude-security plugin to the Security m
       you own or may test (from the plugin's README). A References entry in each language.
 - [x] **The sentence after the list** said "that last one is the neat one", written when claude-red was
       last; it now names the last three (two skills and a plugin) as needing no new software.
-- [x] **Gate (2026-12-14)**: typecheck; 1,666 unit tests; build, link and bundle checks.
+- [x] **A test that failed on fractions of a pixel**: `mobile.spec.ts` "the page ends above the tab bar" measured the
+      footer's bottom at 784.03 against a limit of 784 on CI (twice, the same on rerun), likely a newer Chrome
+      placing edges at sub-pixel positions. It now compares whole pixels (Math.round on both edges), which keeps
+      the rule (no visible overlap) and drops the noise.
+- [x] **Gate (2026-12-14)**: typecheck; 1,666 unit tests; build, link and bundle checks; mobile spec 13 passed.
 ---
 
 > **← Part 2: [`PROGRESS_2.md`](PROGRESS_2.md)** — M16 to M49. **← Part 1: [`PROGRESS_1.md`](PROGRESS_1.md)**

@@ -1,0 +1,175 @@
+/* ===========================================================================
+   THE CERTIFICATE PAGE (`/dogrula/<code>/`).
+
+   Reached from the QR code on a certificate, so most readers are on a phone:
+   the phone's single column is the first thing written and the two columns are
+   added from 700px.
+
+   It arranges the language and adds nothing to it. The head is the certificate's
+   own cobalt side: the same ground, the same doorway, the same robot, so a
+   reader sees at once that the page belongs to the paper in their hand. It
+   takes the `bar-*` tokens, which are the ones made for type on cobalt and do
+   not flip with the theme. The names below it stand in groups with the `arch`
+   top, the language's shape for a group.
+   =========================================================================== */
+
+@layer components {
+  .bz-cert-head {
+    display: grid;
+    gap: 20px;
+    padding: 26px 22px 28px;
+    border-radius: var(--radius-xl);
+    background: var(--color-bar);
+    color: var(--color-on-bar);
+  }
+
+  .bz-cert-door {
+    position: relative;
+    width: 136px;
+    margin-inline: auto;
+  }
+
+  .bz-cert-door > svg {
+    display: block;
+    width: 100%;
+  }
+
+  .bz-cert-door .room { fill: var(--color-bar-chip); }
+
+  .bz-cert-door .edge {
+    fill: none;
+    stroke: var(--color-ornament);
+    stroke-width: 1;
+  }
+
+  /* The picture has the room's cream behind the robot, up to its square edge, and the
+     square is wider than the doorway where the arch narrows: only the robot is shown. */
+  .bz-cert-door > img {
+    position: absolute;
+    left: 7%;
+    bottom: 7%;
+    width: 86%;
+    height: auto;
+    clip-path: polygon(50% 12%, 78% 20%, 90% 32%, 90% 82%, 10% 82%, 10% 32%, 22% 20%);
+  }
+
+  .bz-cert-status {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 8px;
+    margin: 0 0 12px;
+    font-size: var(--text-item);
+    line-height: 1.5;
+  }
+
+  .bz-cert-status > [lang="en"],
+  .bz-cert-words > .bz-cert-line-en,
+  .bz-cert-words > .bz-defs dt { color: var(--color-on-bar-dim); }
+
+  .bz-cert-words > .bz-display {
+    color: var(--color-on-bar);
+    text-wrap: balance;
+  }
+
+  .bz-cert-line {
+    margin: 0;
+    font-size: var(--text-subsection);
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+
+  .bz-cert-line > b { white-space: nowrap; }
+
+  .bz-cert-line-en {
+    margin: 6px 0 20px;
+    font-size: var(--text-control);
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+
+  .bz-cert-words > .bz-defs dd {
+    color: var(--color-on-bar);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .bz-cert-intro {
+    margin: 0 0 20px;
+    text-wrap: pretty;
+  }
+
+  .bz-cert-groups {
+    display: grid;
+    align-items: start;
+    gap: 16px;
+  }
+
+  .bz-cert-group {
+    overflow: hidden;
+    border: 1px solid var(--color-line);
+    border-radius: var(--shape-arch);
+    background: var(--color-surface-raised);
+  }
+
+  .bz-cert-group > h3 {
+    margin: 0;
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--color-line);
+    color: var(--color-on-surface-title);
+    font: 600 var(--text-lead) / 1.3 var(--font-sans);
+  }
+
+  .bz-cert-group > ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .bz-cert-group li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 12px;
+    padding: 10px 16px;
+  }
+
+  .bz-cert-group li + li { border-top: 1px solid var(--color-line); }
+  .bz-cert-group li[data-current] { background: var(--color-surface-sunken); }
+
+  .bz-cert-holder {
+    color: var(--color-on-surface-title);
+    font-size: var(--text-control);
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .bz-cert-project {
+    grid-column: 1;
+    font-size: var(--text-meta);
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+
+  .bz-cert-group .bz-tag {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .bz-cert-course {
+    margin: 30px 0 0;
+    font-size: var(--text-control);
+  }
+
+  @media (min-width: 700px) {
+    .bz-cert-head {
+      grid-template-columns: 184px minmax(0, 1fr);
+      align-items: center;
+      gap: 38px;
+      padding: 34px 38px;
+    }
+
+    .bz-cert-door { width: 100%; }
+    .bz-cert-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+}

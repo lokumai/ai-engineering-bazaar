@@ -19,8 +19,8 @@ description: >
 authority: state
 writes: agent, every session
 status: active
-covers: "M50 to M139, 2026-11-06 onward, and M41, which part 2 held for PR #57"
-last_updated: 2026-12-14
+covers: "M50 to M140, 2026-11-06 onward, and M41, which part 2 held for PR #57"
+last_updated: 2026-12-30
 ---
 
 # 📈 PROGRESS, part 3 — M50 onward
@@ -2854,6 +2854,24 @@ The author, 2026-12-14: add Anthropic's claude-security plugin to the Security m
       placing edges at sub-pixel positions. It now compares whole pixels (Math.round on both edges), which keeps
       the rule (no visible overlap) and drops the noise.
 - [x] **Gate (2026-12-14)**: typecheck; 1,666 unit tests; build, link and bundle checks; mobile spec 13 passed.
+
+## 🏁 Milestone M140: the page a certificate's QR code opens (D150, PROPOSED)
+
+Asked for by Arda on 2026-12-30, for the AI-Powered Program's certificates. **Not to be merged before the
+author decides D150**, which goes against D121 and MANIFESTO §6.
+
+- [x] **`/dogrula/<code>/`**: the confirmation, the congratulation, the title, the project, the date and the
+      code, then everyone who finished the same year. Turkish, with the confirmation and the award sentence
+      repeated in English. The head is the certificate's own cobalt side with its doorway and robot.
+      `src/lib/certificates.ts` (the list and its rules), `src/components/certificate/CertificatePage.tsx`,
+      `src/app/certificate.css`.
+- [x] **Reached from the QR code only**: `noindex`, not in the sitemap, no link from any page
+      (`tests/e2e/certificate.spec.ts` reads the whole export for one); an unknown code is the 404.
+- [x] **Invented people until the results are announced.** A sample page says it is a sample and never says a
+      certificate is valid, and a test refuses a list that mixes invented people with real ones.
+- [ ] The author's decision on D150, and with it MANIFESTO §6 and D121.
+- [ ] The design reviewed by Arda.
+- [ ] The real list, in the same change that removes the sample one, before any certificate is sent.
 ---
 
 > **← Part 2: [`PROGRESS_2.md`](PROGRESS_2.md)** — M16 to M49. **← Part 1: [`PROGRESS_1.md`](PROGRESS_1.md)**

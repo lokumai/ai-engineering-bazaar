@@ -9,7 +9,7 @@ authority: map
 writes: agent, when files move
 status: active
 covers: the whole harness
-last_updated: 2026-11-19
+last_updated: 2026-12-30
 harness: kiacontext v0.3
 ---
 
@@ -91,6 +91,7 @@ and the same explanation given in person for the third time. See `genesis/GENESI
 | 2026-11-19 | CI gates the deploy: a commit deploys only if its own CI run succeeded and it is still `main`'s head; read-only workflows, pinned actions, an audit step | M134 (D147), PR #147 (`specs/ARCHITECTURE.md` §12) |
 | 2026-11-19 | Progress moves between the site and the mobile app inside a link: a QR code on the progress page, and `/transfer/` | M130 (D144) |
 | 2026-11-19 | The app link files, so the mobile app opens the site's addresses; merged once the store identifiers are filled | M131 (D145) |
+| 2026-12-30 | Proposed, for the author to decide: the page a certificate's QR code opens, at `/dogrula/<code>/` | M140 (D150) |
 
 **The harness itself was installed on 2026-09-08**, 107 commits in (`git rev-list --count 4832e2a^`). Everything before that date was
 reconstructed from git and is labelled as inferred inside each file.

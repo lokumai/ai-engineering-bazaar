@@ -9,8 +9,8 @@ description: >
 authority: reasoning
 writes: agent, when a decision is taken
 status: active
-covers: "D97 to D149 so far, and D89, which part 2 held for PR #57 — 2026-11-06 onward"
-last_updated: 2026-12-12
+covers: "D97 to D150 so far (D150 is a proposal, not a decision), and D89, which part 2 held for PR #57 — 2026-11-06 onward"
+last_updated: 2026-12-30
 ---
 
 # 🧠 BRAINSTORM, part 3 — D97 onward
@@ -1503,6 +1503,29 @@ these numbers that get stale quickly. review MANIFESTO carefully and revise it a
 - **Rejected:** writing and maintaining a course per tool (stale within weeks, and the vendor already keeps
   one); putting the alternatives first (the four Claude courses remain the required path); linking a
   course that could not be verified (Cursor's learn page now redirects off Cursor's site).
+
+### D150 · A page behind each certificate's QR code · 2026-12-30
+status: proposed, **the author decides**
+
+- **Context:** the first AI-Powered graduation projects are assessed, and the certificate the program designed
+  carries a QR code marked "Scan to verify". It has to open something. Arda, who runs the assessment, asked for
+  a page that only the code leads to, which congratulates the people who finished and names them.
+- **This goes against D121 and MANIFESTO §6 as they stand.** D121 says the site gets no certificate verification
+  page and rejected a public `/certificates/` page because it would put a credential on the site; §6 says the
+  site holds none. Neither text is changed here: a promise is the author's to change. If this is accepted, §6
+  needs one sentence and D121 a pointer here; if it is refused, the QR code goes to an address outside the site.
+- **Proposal (M140):** `/dogrula/<code>/`, one static page per certificate, prerendered from
+  `src/lib/certificates.ts`. An unknown code is the 404. Assessment stays where D121 put it: the site has no
+  exam, no score, no account and no form, and it stores nothing about a visitor. No page links to a
+  certificate, it is `noindex`, and it is in no sitemap; a page lists the other holders by name and project
+  and never by code.
+- **What it costs:** the repository is public, so the list of holders is public in it, whatever the page says.
+  It holds a name, a title, a project and a date, and must hold nobody who did not receive a certificate.
+- **Rejected:** a page that takes a typed code (it needs the whole list in the browser, or a server); one page
+  for everybody with no code (it confirms no certificate); the project's repository as the QR target (some are
+  private, and it says nothing about the certificate).
+- **Open:** whether the list should stay in the repository or be given to the deploy as a secret, which would
+  keep the names out of the history but not off the pages.
 ---
 
 > **← Part 2: [`BRAINSTORM_2.md`](BRAINSTORM_2.md)** — D26 to D96. **← Part 1:

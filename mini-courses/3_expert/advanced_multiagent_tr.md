@@ -11,6 +11,8 @@ protokolleri ve koordinasyon desenleri.
 - Paylaşılan context'e karşı izole context, ve her birinin maliyeti
 - Koordinasyon hataları, ve nasıl tespit edildikleri
 - Subagent'lar için context forking: boş bir context yerine üst agent'ın context'inin bir kopyasıyla başlayan bir subagent
+- Proposer ve verifier: bir agent önerir, diğeri kontrol eder
+- Arka planda çalışan agent'lar ve nasıl izlendikleri
 
 **Başlangıç için kaynaklar**:
 - [Multi-agent sistemler](https://docs.langchain.com/oss/python/langchain/multi-agent): desenler ve ödünleşmeler, onlara adını veren framework'ten

@@ -9,8 +9,8 @@ description: >
 authority: reasoning
 writes: agent, when a decision is taken
 status: active
-covers: "D97 to D149 so far, and D89, which part 2 held for PR #57 — 2026-11-06 onward"
-last_updated: 2026-12-12
+covers: "D97 to D150 so far, and D89, which part 2 held for PR #57 — 2026-11-06 onward"
+last_updated: 2026-12-30
 ---
 
 # 🧠 BRAINSTORM, part 3 — D97 onward
@@ -1503,6 +1503,15 @@ these numbers that get stale quickly. review MANIFESTO carefully and revise it a
 - **Rejected:** writing and maintaining a course per tool (stale within weeks, and the vendor already keeps
   one); putting the alternatives first (the four Claude courses remain the required path); linking a
   course that could not be verified (Cursor's learn page now redirects off Cursor's site).
+
+### D150 · Agent swarms get their own Expert module · 2026-12-30
+
+- **Decision:** Advanced Agent Swarms follows Advanced Multi-Agent. That module keeps a few agents with set
+  roles; this one covers many parallel workers. Dynamic Workflows stay taught in Advanced Loop Engineering
+  and are only compared here. Fundamentals uses "swarm" for the Network design, so this module says first
+  which one it means.
+- **Rejected:** a section inside Advanced Multi-Agent (the author: too crowded and too advanced); the title
+  without "Advanced" (every Expert module carries the prefix).
 ---
 
 > **← Part 2: [`BRAINSTORM_2.md`](BRAINSTORM_2.md)** — D26 to D96. **← Part 1:

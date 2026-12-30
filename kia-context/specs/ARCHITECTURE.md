@@ -173,7 +173,7 @@ order of the `CategorySlug` union in `src/lib/content/categories.ts`.
 
 **A module** has a `name` (the file stem, and the source of its URL slug), a required `title`, a
 `status` of `ready` or `draft`, a duration in `minutes`, a list of `needs` naming prerequisites **by
-name**, and free-text `notes` that nothing reads. There are **46**, of which **21** are `ready`
+name**, and free-text `notes` that nothing reads. There are **47**, of which **21** are `ready`
 (measured 2026-11-19: `node -e "const c=require('js-yaml').load(require('fs').readFileSync('mini-courses/curriculum.yaml','utf8')).categories;
 console.log(c.flatMap(k=>k.modules).length, c.flatMap(k=>k.modules).filter(m=>m.status==='ready').length)"`; counting
 `- name:` lines undercounts, because some modules are written in flow style). The count has moved with the
@@ -881,7 +881,7 @@ red and teaches nobody anything. The suite was cut from 1,948 tests that pinned 
 few hundred rule-checking ones in September 2026, and four more pinned assertions were replaced on
 2026-09-08.
 
-The one deliberate exception is `tests/e2e/sheets.ts`, which types out every module (46 `sheet(` calls on 2026-11-19), their routes,
+The one deliberate exception is `tests/e2e/sheets.ts`, which types out every module (47 `sheet(` calls on 2026-12-30), their routes,
 titles and formats **by hand**, precisely so that a renumber, a slug change or a stub being written
 fails a test and someone has to look. `tests/e2e/index-sheet.spec.ts` reconciles that list against the
 manifest the site actually renders, which is what keeps the duplication honest.

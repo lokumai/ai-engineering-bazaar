@@ -11,6 +11,8 @@ Multi-Agent Systems.
 - Shared context against isolated context, and what each costs
 - Coordination failures, and how they are detected
 - Context forking for subagents: a subagent that starts from a copy of its parent's context, not from an empty one
+- Proposer and verifier: one agent suggests, another checks
+- Background agents, and how to monitor them
 
 **References to start from**:
 - [Multi-agent systems](https://docs.langchain.com/oss/python/langchain/multi-agent): the patterns and the trade-offs, from the framework that names them

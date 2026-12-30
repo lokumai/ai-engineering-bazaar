@@ -251,6 +251,17 @@ categories:
           coordination context delegation (handoff) vs subagent context
           delegation vs messaging pool, background agents and monitoring,
           context forking for subagents
+      - name: advanced_agent_swarms
+        title: Advanced Agent Swarms
+        status: draft
+        notes: >-
+          many parallel workers on one goal, not the Network design; message
+          board vs metaharness vs dynamic workflows (dynamic workflows are
+          taught in Advanced Loop Engineering), context scaling, shared memory
+          and workspaces, swarm harness, when one agent is better;
+          https://www.letta.com/blog/studying-swarm-architectures/
+          https://www.letta.com/blog/swarm-harness/
+          https://arxiv.org/abs/2612.31265
       - name: advanced_agent_architectures
         title: Advanced Agent Architectures
         status: draft

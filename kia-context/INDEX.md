@@ -23,7 +23,7 @@ to start work.
 ## 1. The project in five lines
 
 **AI Engineering Bazaar** is a short, human-written course on how modern AI systems are actually
-built: **46 modules in 5 levels, 21 of them written, every one in English and Turkish, and the 21 written ones in Persian too; and 21 For Everyone versions (Fundamentals, Intermediate and Ecosystem), each in all three languages** (measured 2026-11-19: modules and `ready` with the `js-yaml` one-liner in `specs/ARCHITECTURE.md` §2; For Everyone with `find mini-courses -path '*/everyone/*.md' ! -name '*_tr.md' ! -name '*_fa.md' | wc -l`, and the same with `_tr` and `_fa`).
+built: **47 modules in 5 levels, 21 of them written, every one in English and Turkish, and the 21 written ones in Persian too; and 21 For Everyone versions (Fundamentals, Intermediate and Ecosystem), each in all three languages** (measured 2026-11-19: modules and `ready` with the `js-yaml` one-liner in `specs/ARCHITECTURE.md` §2; For Everyone with `find mini-courses -path '*/everyone/*.md' ! -name '*_tr.md' ! -name '*_fa.md' | wc -l`, and the same with `_tr` and `_fa`).
 It is free, ungated, and published as a static site at `ai-bazaar.lokum.dev` (D92; it was `lokumai.github.io/ai-engineering-bazaar`).
 
 Two halves live in one repository and meet at one file. The **corpus** is markdown under

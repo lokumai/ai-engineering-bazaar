@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://github.com/amirkiarafiei/kia-context"><img alt="Kia Context enabled" src="https://raw.githubusercontent.com/amirkiarafiei/kia-context/main/assets/badge.svg"></a>
+</p>
+
 # AI Engineering Bazaar
 
 ![AI Engineering Bazaar, by Lokum AI. An Iznik tile mural of a bazaar arcade whose hanging lanterns are wired to a neural chip](assets/banner-tiles.jpeg)

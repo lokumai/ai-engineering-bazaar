@@ -313,8 +313,10 @@ categories:
           spectrum (controlled, declarative, open), A2UI, MCP Apps, OpenUI,
           json-render, CopilotKit, assistant-ui, Agent Client Protocol ACP, TUI
           for agents. Sources include https://www.assistant-ui.com/,
-          https://www.openui.com/, https://www.copilotkit.ai/generative-ui-spectrum
-          and https://www.copilotkit.ai/generative-ui
+          https://www.openui.com/, https://www.copilotkit.ai/generative-ui-spectrum,
+          https://www.copilotkit.ai/generative-ui and
+          https://github.com/CopilotKit/OpenIntelligentUI (choosing text, component
+          or custom UI per answer; generated code in a sandboxed iframe)
       - name: advanced_agent_deployment
         title: Advanced Agent Deployment
         status: draft

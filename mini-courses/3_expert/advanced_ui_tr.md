@@ -7,6 +7,7 @@ Agentic UI'da streaming'in ve human in the loop'un ötesindeki her şey: insanı
 **Bu modülde işlenecek konular**:
 - Generative UI: agent'ın yalnızca içindeki metni değil arayüzün kendisini üretmesi, bunu yapmanın yolları ve her birinin artıları ile eksileri
 - Generative UI yelpazesi: kontrollü, bildirimsel ve açık arayüzler
+- Her cevabın biçimini seçmek: düz metin, hazır bir bileşen ya da özel bir arayüz; üretilen kodu bir sandbox içinde güvenle çalıştırmak
 - Shared state: ekranın ve agent'ın aynı uygulama state'ini okuyup yazması
 - Yönlendirme: agent çalışırken insanın bir run'ı başka yöne çevirmesi
 - Agentic generative UI: agent çalışırken üretilen arayüz
@@ -29,7 +30,7 @@ Agentic UI'da streaming'in ve human in the loop'un ötesindeki her şey: insanı
 - [AGenUI](https://github.com/AGenUI/AGenUI): iOS, Android ve HarmonyOS için native bir A2UI renderer'ı, yani protokol tarayıcı yerine telefona ulaşıyor
 - [AG-UI: state](https://docs.ag-ui.com/concepts/state): agent'ın state'i ile ön yüzün nasıl aynı hizada kaldığı
 - [CopilotKit: agent-app context](https://docs.copilotkit.ai/agent-app-context), [shared state](https://docs.copilotkit.ai/shared-state) ve [frontend tools](https://docs.copilotkit.ai/frontend-tools): bir agent'ın içinde yaşadığı uygulamayı okuyup üzerinde iş yapmasını sağlayan üç parça
-- [OpenGenerativeUI](https://github.com/CopilotKit/OpenGenerativeUI): CopilotKit'in açık kaynak generative UI framework'ü
+- [Open Intelligent UI](https://github.com/CopilotKit/OpenIntelligentUI): CopilotKit'in açık kaynak sohbet uygulaması, eski adıyla OpenGenerativeUI; her cevap metin, hazır bir bileşen ya da özel bir arayüz olabiliyor. Basit tablolar A2UI kullanıyor, üretilen HTML, CSS ve JavaScript ise izole bir iframe içinde çalışıyor
 - [json-render](https://github.com/vercel-labs/json-render): Vercel Labs'ın generative UI framework'ü
 - [assistant-ui · The frontend library for AI agents](https://www.assistant-ui.com/): yapay zekâ sohbetleri için açık kaynak React bileşenleri ve runtime'lar; streaming, tool'lar ve kalıcılık ile
 - [OpenUI - The Open Standard for Generative UI](https://www.openui.com/): generative UI için renderer'dan bağımsız açık bir standart, streaming öncelikli, JSON göndermekten çok daha az token iddiasıyla
